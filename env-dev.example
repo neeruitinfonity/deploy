@@ -2,7 +2,6 @@
 SOURCE_RPC_URL=
 SIGNER_ACCOUNT_ADDRESS=
 SIGNER_ACCOUNT_PRIVATE_KEY=
-SLOT_ID=
 SNAPSHOT_CONFIG_REPO=https://github.com/powerloom/snapshotter-configs
 SNAPSHOT_CONFIG_REPO_BRANCH=base_uniswapv2
 SNAPSHOTTER_COMPUTE_REPO=https://github.com/powerloom/snapshotter-computes
@@ -11,7 +10,7 @@ POOLER_BRANCH=base-uniswapv2
 PROST_RPC_URL=https://rpc-prost-1h-sv2cc82c3x.t.conduit.xyz
 PROTOCOL_STATE_CONTRACT=
 RELAYER_HOST=https://relayer-devnet-1d.powerloom.dev
-NAMESPACE=UNISWAPV2
+NAMESPACE=BASEUNISWAPV2
 PROST_CHAIN_ID=11165
 # Optional
 POWERLOOM_REPORTING_URL=
